@@ -1,0 +1,86 @@
+2025-12-19 13:51:10 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-12-19 13:51:10 INFO  c.w.WorkforceSchedulerApplication - Starting WorkforceSchedulerApplication using Java 17.0.8.1 with PID 13036 (D:\Spring Workspace\Spring\WorkforceScheduler\target\classes started by DELL in D:\Spring Workspace\Spring\WorkforceScheduler)
+2025-12-19 13:51:10 INFO  c.w.WorkforceSchedulerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-19 13:51:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-19 13:51:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 156 ms. Found 5 JPA repository interfaces.
+2025-12-19 13:51:14 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-19 13:51:14 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:51:14 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-19 13:51:14 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-19 13:51:14 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-19 13:51:14 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3845 ms
+2025-12-19 13:51:14 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-19 13:51:15 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-12-19 13:51:15 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-19 13:51:16 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-19 13:51:16 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-19 13:51:16 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@129b69b2
+2025-12-19 13:51:16 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-19 13:51:17 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-19 13:51:17 WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-19 13:51:20 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-19 13:51:21 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-19 13:51:22 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-19 13:51:23 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-19 13:51:24 INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2b24fcba, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@59f2a9e9, org.springframework.security.web.context.SecurityContextHolderFilter@2f9a7d6f, org.springframework.security.web.header.HeaderWriterFilter@550482aa, org.springframework.web.filter.CorsFilter@6c37b0de, org.springframework.security.web.authentication.logout.LogoutFilter@7f6e9e03, com.workforce.config.JwtFilter@15d114ce, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@12039ae0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1fb320de, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3f774d60, org.springframework.security.web.session.SessionManagementFilter@3fc261b7, org.springframework.security.web.access.ExceptionTranslationFilter@7b4fbedb, org.springframework.security.web.access.intercept.AuthorizationFilter@61427cd3]
+2025-12-19 13:51:25 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:51:25 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-19 13:51:25 INFO  c.w.WorkforceSchedulerApplication - Started WorkforceSchedulerApplication in 16.694 seconds (process running for 18.872)
+2025-12-19 13:52:31 INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-19 13:52:31 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:52:31 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-19 13:52:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-19 13:52:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-19 13:53:46 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-12-19 13:53:46 INFO  c.w.WorkforceSchedulerApplication - Starting WorkforceSchedulerApplication using Java 17.0.8.1 with PID 3740 (D:\Spring Workspace\Spring\WorkforceScheduler\target\classes started by DELL in D:\Spring Workspace\Spring\WorkforceScheduler)
+2025-12-19 13:53:46 INFO  c.w.WorkforceSchedulerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-19 13:53:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-19 13:53:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 224 ms. Found 5 JPA repository interfaces.
+2025-12-19 13:53:50 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-19 13:53:50 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:53:50 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-19 13:53:50 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-19 13:53:51 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-19 13:53:51 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4096 ms
+2025-12-19 13:53:51 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-19 13:53:51 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-12-19 13:53:51 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-19 13:53:52 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-19 13:53:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-19 13:53:53 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@be616f0
+2025-12-19 13:53:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-19 13:53:53 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-19 13:53:53 WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-19 13:53:57 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-19 13:53:57 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-19 13:53:59 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-19 13:54:00 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-19 13:54:02 INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@63f79099, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4def8aaa, org.springframework.security.web.context.SecurityContextHolderFilter@60a98fa6, org.springframework.security.web.header.HeaderWriterFilter@6434d49e, org.springframework.web.filter.CorsFilter@43cc7bb7, org.springframework.security.web.authentication.logout.LogoutFilter@b632594, com.workforce.config.JwtFilter@60b5e80d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1de78f97, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@36b6ce5d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3ffa3cdb, org.springframework.security.web.session.SessionManagementFilter@352df548, org.springframework.security.web.access.ExceptionTranslationFilter@4c902a72, org.springframework.security.web.access.intercept.AuthorizationFilter@20f1c8ed]
+2025-12-19 13:54:03 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:54:03 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-19 13:54:03 INFO  c.w.WorkforceSchedulerApplication - Started WorkforceSchedulerApplication in 17.89 seconds (process running for 20.262)
+2025-12-19 13:54:14 INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-19 13:54:14 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:54:14 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-19 13:54:14 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-19 13:54:15 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-19 13:54:28 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-12-19 13:54:28 INFO  c.w.WorkforceSchedulerApplication - Starting WorkforceSchedulerApplication using Java 17.0.8.1 with PID 12848 (D:\Spring Workspace\Spring\WorkforceScheduler\target\classes started by DELL in D:\Spring Workspace\Spring\WorkforceScheduler)
+2025-12-19 13:54:28 INFO  c.w.WorkforceSchedulerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-19 13:54:30 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-19 13:54:30 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 167 ms. Found 5 JPA repository interfaces.
+2025-12-19 13:54:31 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-19 13:54:31 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-19 13:54:31 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-19 13:54:31 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-12-19 13:54:31 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-19 13:54:31 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3677 ms
+2025-12-19 13:54:32 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-19 13:54:32 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-12-19 13:54:32 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-19 13:54:33 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-19 13:54:33 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-19 13:54:34 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@389008d1
+2025-12-19 13:54:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-19 13:54:34 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-19 13:54:34 WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
